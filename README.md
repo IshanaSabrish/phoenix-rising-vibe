@@ -1,73 +1,76 @@
-# Welcome to your Lovable project
+# Phoenix Rising Vibe
 
-## Project info
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/IshanaSabrish/phoenix-rising-vibe?style=social)](https://github.com/IshanaSabrish/phoenix-rising-vibe/stargazers)
 
-**URL**: https://lovable.dev/projects/34d77307-2bcc-4380-b5cd-33ec24e9d036
+A modern, responsive website for Phoenix Rising Vibe, featuring beautiful 3D animations and interactive components. Built with React, TypeScript, and Framer Motion.
 
-## How can I edit this code?
+[![Live Demo](https://img.shields.io/badge/View-Live%20Demo-blue)](https://IshanaSabrish.github.io/phoenix-rising-vibe)
 
-There are several ways of editing your application.
+## ✨ Features
 
-**Use Lovable**
+- 🚀 Interactive 3D Phoenix model with particle effects
+- 🌓 Dark/light mode support
+- 📱 Fully responsive design
+- ⚡ Built with Vite for fast development
+- 🎨 Styled with Tailwind CSS
+- 🎭 Smooth animations with Framer Motion
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/34d77307-2bcc-4380-b5cd-33ec24e9d036) and start prompting.
+## 🛠️ Technologies Used
 
-Changes made via Lovable will be committed automatically to this repo.
+- **Frontend**: React 18, TypeScript
+- **Styling**: Tailwind CSS
+- **Animation**: Framer Motion
+- **3D Graphics**: Three.js (via React Three Fiber)
+- **Build Tool**: Vite
+- **Deployment**: GitHub Pages
 
-**Use your preferred IDE**
+## 🚀 Getting Started
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Prerequisites
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- Node.js (v16 or later)
+- npm (v8 or later) or yarn
 
-Follow these steps:
+### Installation
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/IshanaSabrish/phoenix-rising-vibe.git](https://github.com/IshanaSabrish/phoenix-rising-vibe.git)
+   cd phoenix-rising-vibe
+Install dependencies:
+bash
+npm install
+# or
+yarn
+Start the development server:
+bash
 npm run dev
-```
+# or
+yarn dev
+Open http://localhost:5173 to view it in your browser.
+🚀 Deployment
+To deploy to GitHub Pages:
 
-**Edit a file directly in GitHub**
+bash
+# Build the project
+npm run build
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+# Deploy to GitHub Pages
+npm run deploy
+📂 Project Structure
+src/
+├── assets/          # Images and static files
+├── components/      # Reusable UI components
+├── pages/           # Page components
+└── styles/          # Global styles and Tailwind config
+🤝 Contributing
+Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are greatly appreciated.
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/34d77307-2bcc-4380-b5cd-33ec24e9d036) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Fork the Project
+Create your Feature Branch (git checkout -b feature/AmazingFeature)
+Commit your Changes (git commit -m 'Add some AmazingFeature')
+Push to the Branch (git push origin feature/AmazingFeature)
+Open a Pull Request
+📄 License
+Distributed under the MIT License. See LICENSE for more information.
