@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Phoenix Club Design System - Modern tech aesthetic with dark themes and cyber accents */
+
+@layer base {
+  :root {
+    /* Phoenix Dark Theme */
+    --background: 225 25% 8%;
+    --foreground: 210 40% 95%;
+
+    --card: 224 30% 12%;
+    --card-foreground: 210 40% 95%;
+
+    --popover: 224 30% 12%;
+    --popover-foreground: 210 40% 95%;
+
+    /* Phoenix Brand Colors */
+    --primary: 190 100% 50%;  /* Cyan accent */
+    --primary-foreground: 225 25% 8%;
+
+    --secondary: 250 45% 25%;  /* Deep purple */
+    --secondary-foreground: 210 40% 95%;
+
+    --muted: 224 20% 20%;
+    --muted-foreground: 215 15% 60%;
+
+    --accent: 270 70% 60%;  /* Purple accent */
+    --accent-foreground: 210 40% 95%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 95%;
+
+    --border: 224 30% 20%;
+    --input: 224 30% 15%;
+    --ring: 190 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Phoenix Custom Design Tokens */
+    --phoenix-orange: 15 90% 55%;  /* Phoenix fire color */
+    --cyber-blue: 190 100% 50%;    /* Main cyan */
+    --cyber-purple: 270 70% 60%;   /* Purple accent */
+    --deep-navy: 225 25% 8%;       /* Background */
+    --card-dark: 224 30% 12%;      /* Card background */
+    
+    /* Gradients */
+    --gradient-cyber: linear-gradient(135deg, hsl(var(--cyber-blue)), hsl(var(--cyber-purple)));
+    --gradient-phoenix: linear-gradient(135deg, hsl(var(--phoenix-orange)), hsl(var(--cyber-purple)));
+    --gradient-card: linear-gradient(135deg, hsl(var(--card-dark)), hsl(224 25% 15%));
+    --gradient-hero: linear-gradient(180deg, hsl(var(--deep-navy)), hsl(224 30% 10%));
+    
+    /* Glows and Effects */
+    --glow-cyber: 0 0 30px hsl(var(--cyber-blue) / 0.3);
+    --glow-purple: 0 0 30px hsl(var(--cyber-purple) / 0.3);
+    --glow-orange: 0 0 40px hsl(var(--phoenix-orange) / 0.4);
+    --shadow-card: 0 8px 32px hsl(var(--deep-navy) / 0.8);
+    --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    --shadow-neon: 0 0 50px hsl(var(--cyber-blue) / 0.5);
+    
+    /* Glassmorphism */
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-backdrop: blur(16px);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-glow: box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-3d: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    background: var(--gradient-hero);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  /* Phoenix Component Variants */
+  .hero-button {
+    @apply bg-gradient-to-r from-primary to-accent text-primary-foreground font-semibold px-8 py-4 rounded-lg;
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-[var(--glow-cyber)];
+    @apply transform-gpu hover:-translate-y-1;
+    box-shadow: 0 10px 25px hsl(var(--primary) / 0.3);
+  }
+  
+  .hero-button-outline {
+    @apply border-2 border-primary text-primary bg-transparent font-semibold px-8 py-4 rounded-lg;
+    @apply transition-all duration-300 hover:bg-primary hover:text-primary-foreground hover:shadow-[var(--glow-cyber)];
+    @apply transform-gpu hover:-translate-y-1;
+    backdrop-filter: blur(10px);
+    background: var(--glass-bg);
+  }
+  
+  .phoenix-card {
+    @apply bg-card rounded-xl p-6 border border-border relative overflow-hidden;
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-card);
+    @apply transition-all duration-500 hover:scale-105 hover:shadow-[var(--glow-purple)];
+    backdrop-filter: var(--glass-backdrop);
+    border: 1px solid var(--glass-border);
+  }
+  
+  .phoenix-card::before {
+    content: '';
+    @apply absolute inset-0 opacity-0 transition-opacity duration-500;
+    background: linear-gradient(45deg, transparent, hsl(var(--primary) / 0.1), transparent);
+    transform: translateX(-100%);
+  }
+  
+  .phoenix-card:hover::before {
+    @apply opacity-100;
+    transform: translateX(100%);
+    transition: transform 0.6s ease-out;
+  }
+  
+  .cyber-heading {
+    @apply text-transparent bg-clip-text;
+    background: var(--gradient-cyber);
+    @apply font-bold text-4xl md:text-6xl tracking-tight;
+    text-shadow: 0 0 30px hsl(var(--cyber-blue) / 0.5);
+  }
+  
+  .glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-backdrop);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-glass);
+    @apply rounded-xl transition-all duration-300;
+  }
+  
+  .interactive-card {
+    @apply phoenix-card transform-gpu transition-all duration-500;
+    @apply hover:rotate-1 hover:scale-105;
+    perspective: 1000px;
+  }
+  
+  .interactive-card:hover {
+    transform: rotateY(5deg) rotateX(5deg) scale(1.05);
+    box-shadow: var(--shadow-neon);
+  }
+  
+  .neon-glow {
+    @apply transition-all duration-300;
+    filter: drop-shadow(0 0 10px hsl(var(--primary) / 0.6));
+  }
+  
+  .neon-glow:hover {
+    filter: drop-shadow(0 0 20px hsl(var(--primary) / 0.8));
+    transform: scale(1.1);
+  }
+  
+  .phoenix-flame {
+    @apply absolute -top-2 -right-2 w-8 h-8 opacity-0 transition-all duration-300;
+    background: linear-gradient(45deg, hsl(var(--phoenix-orange)), hsl(var(--accent)));
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  }
+  
+  .phoenix-card:hover .phoenix-flame {
+    @apply opacity-100 animate-pulse;
+  }
+}
